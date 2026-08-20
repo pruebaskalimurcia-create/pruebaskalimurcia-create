@@ -1,4 +1,4 @@
-# ¡Hola! Soy Daniel Hidalgo Serrano 👋
+# ¡Hola! Soy Daniel Hidalgo 👋
 
 Bienvenido a mi perfil de GitHub. Soy el desarrollador de **LemonPop**, un ecosistema de música ligero y moderno diseñado para Windows. Mi objetivo es crear herramientas de audio eficientes y dar visibilidad a nuevos talentos y artistas emergentes en España.
 
