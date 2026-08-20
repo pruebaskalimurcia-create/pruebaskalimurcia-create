@@ -20,7 +20,7 @@ Bienvenido a mi perfil de GitHub. Soy el desarrollador de **LemonPop**, un ecosi
 Si quieres instalar mi reproductor de música de forma inmediata en cualquier ordenador con Windows, puedes abrir tu terminal (`cmd` o `PowerShell`) y ejecutar el comando oficial validado en el repositorio comunitario de Microsoft:
 
 ```bash
-winget install LemonPop.LemonPop
+winget install LemonPop
 ```
 
 ---
